@@ -1,0 +1,14 @@
+name = "door-monitor-offline"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+CHAT_ID = "YOUR_CHAT_ID"
+THREAD_ID = "YOUR_TOPIC_ID"
+
+# Run once every minute
+[triggers]
+crons = ["* * * * *"]
+
+# The bot token is NOT stored here. Set it with:
+#   npx wrangler secret put BOT_TOKEN
