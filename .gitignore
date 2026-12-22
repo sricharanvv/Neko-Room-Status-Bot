@@ -1,0 +1,12 @@
+# Private values - never commit these
+secrets.h
+.dev.vars
+.env
+
+# Cloudflare / Node
+node_modules/
+.wrangler/
+
+# OS / editor
+.DS_Store
+Thumbs.db
